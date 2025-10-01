@@ -1,9 +1,12 @@
 # PVA4 - Programování a vývoj aplikací
 ## Cvičení 03: Formuláře a jejich zpracování
+
+Pro vypracování úkolů použij šablonu `template.html`
+
 ### 1. Formulář
 Název souboru: `formular.php`
 
-Vytvořte script generující HTML stránku s formulářem. Jako vzor můžete použít HTML z minulého cvičení. Od uživatele vyžadujte zadání jména, příjmení, věk a email a heslo.
+Vytvořte script generující HTML stránku s formulářem. Od uživatele vyžadujte zadání jména, příjmení, věk a email a heslo.
 Po odeslání formuláře zobrazte všechny hodnoty uživateli ve formátu:
 Do formuláře bylo zadáno:
 * Vaše jméno: _Jméno Příjmeni_
